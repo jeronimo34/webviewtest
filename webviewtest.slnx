@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="webviewtest/webviewtest.csproj" />
+  <Project Path="winformstest/winformstest.csproj" />
+</Solution>
